@@ -1,6 +1,5 @@
 Welcome to the mobilex-docs wiki!
 
-***
 
 MobileX-Cluster 가 무엇인지, 기본적인 명령어를 정리한 페이지 입니다.
 
@@ -13,3 +12,12 @@ This page provides an overview of the MobileX-Cluster and summarizes basic comma
 
 ***
 
+### MobileX 
+
+***
+
+공부 참고 자료
+
+* [수업 Lab 자료](https://github.com/SmartX-Labs/SmartX-Mini)
+
+* [김종원 교수님 강의 자료](https://gist.edwith.org/computer-systems)
